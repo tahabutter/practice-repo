@@ -1,2 +1,9 @@
 this is my first code in github
 now im going to pull my gitcode local
+
+1 Taha
+2 hanan
+3 ali
+4 ahmad
+5 zain
+6 abubakar
